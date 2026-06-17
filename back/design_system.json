@@ -1,0 +1,36 @@
+{
+    "LITERAL_HUES" : {
+        "red": 0.0, "orange": 0.08, "yellow": 0.16, "green": 0.33, 
+        "blue": 0.6, "purple": 0.8, "pink": 0.9
+    },
+
+    "SPECIAL_TONES" : {
+        "golden": [0.12, 0.8, 0.9],  
+        "silver": [0.0, 0.0, 0.75],  
+        "brown": [0.08, 0.7, 0.4]   
+    },
+
+    "MODIFIERS" : {
+        "bright": "high_v", "light": "high_v", "shiny": "high_v", "clear": "high_v", "glow": "high_v",
+        "dark": "low_v", "deep": "low_v", "dim": "low_v", "heavy": "low_v", "shadow": "low_v",
+        "pale": "low_s", "soft": "low_s", "faint": "low_s", "pastel": "low_s", "faded": "low_s",
+        "vivid": "high_s", "intense": "high_s", "strong": "high_s", "vibrant": "high_s",
+        "warm": "warm", "hot": "warm", "cozy":"warm",
+        "cool": "cool", "cold": "cool", "chilly": "cool", "icy": "cool"
+    },
+    "MODIFIER_RULES" : {
+    "high_v": [0.0,  0.0,  0.3 ],
+    "low_v":  [0.0,  0.0, -0.4 ],
+    "low_s":  [0.0, -0.5,  0.15],
+    "high_s": [0.0,  0.4,  0.0 ],
+    "warm":   [-0.15, 0.0, 0.0 ],
+    "cool":   [0.15,  0.0, 0.0 ]
+    },
+
+    "FILTERS" : {
+        "black": {"s_limit": 0.08, "v": 0.15},
+        "white": {"s_limit": 0.02, "v": 0.995},
+        "gray":  {"s_limit": 0.05, "v": 0.5},
+        "grey":  {"s_limit": 0.05, "v": 0.5}
+    }
+}

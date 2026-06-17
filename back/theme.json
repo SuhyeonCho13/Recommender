@@ -1,0 +1,32 @@
+{
+  "blue": {
+    "keywords": ["blue", "ocean", "water", "sea", "sky", "cold", "deep", "calm", "sad", "vast", "cool", "rain","ice"],
+    "h_range": [0.55, 0.65],
+    "s_range": [0.3, 0.9],
+    "v_range": [0.3, 0.9]
+  },
+  "red": {
+    "keywords": ["red", "hot", "fire", "warm", "passion", "angry", "blood", "spicy", "love", "danger", "sun"],
+    "h_range": [0.0, 0.05],
+    "s_range": [0.4, 0.9],
+    "v_range": [0.3, 0.9]
+  },
+  "green": {
+    "keywords": ["green", "forest", "tree", "grass", "nature", "fresh", "life", "wood", "wild", "plant"],
+    "h_range": [0.25, 0.40],
+    "s_range": [0.3, 0.8],
+    "v_range": [0.3, 0.8]
+  },
+  "purple": {
+    "keywords": ["purple", "magic", "mystic", "dream", "space", "cyber", "neon", "dark", "night", "galaxy"],
+    "h_range": [0.70, 0.85],
+    "s_range": [0.3, 0.9],
+    "v_range": [0.2, 0.8]
+  },
+  "grayscale": {
+    "keywords": ["black", "white", "gray", "grey","shadow", "empty", "pale", "silver", "ash", "gloom"],
+    "h_range": [0.0, 0.0],
+    "s_range": [0.0, 0.1],
+    "v_range": [0.1, 0.9]
+  }
+}
